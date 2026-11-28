@@ -1,5 +1,5 @@
 {
-  "actualizado_distribuciones": "2026-11-16",
+  "actualizado_distribuciones": "2026-11-28",
   "nota": "La última distribución de cada FIBRA se toma solo de avisos oficiales de la BMV o BIVA. El precio, la variación, el rango de 52 semanas, la capitalización y el rendimiento bruto a 12 meses se actualizan en días hábiles con Yahoo Finance. El NAV se anota cuando la emisora lo publica en su reporte trimestral oficial, o se calcula como patrimonio o capital contable controlador entre CBFIs en circulación (o con derecho a distribución, si el reporte lo desglosa así) y se marca como calculado, con fecha y fuente. Si no hay esas cifras oficiales, se muestra «no publicado». No es recomendación de inversión.",
   "fibras": [
     {
@@ -12,11 +12,11 @@
       "sector": "Industrial",
       "sitio": "https://www.fibramty.com/",
       "frecuencia": "mensual",
-      "dist": 0.0708123117982,
-      "periodo": "flujo de julio 2026 (pago mensual)",
-      "fecha_ex": "2026-10-29",
-      "fecha_pago": "2026-10-30",
-      "fuente_dist": "https://www.bmv.com.mx/docs-pub/fibderec/fibderec_1596848_1.pdf",
+      "dist": 0.066916614908,
+      "periodo": "flujo de agosto 2026 (pago mensual, reembolso de capital)",
+      "fecha_ex": "2026-11-27",
+      "fecha_pago": "2026-11-30",
+      "fuente_dist": "https://www.bmv.com.mx/docs-pub/fibderec/fibderec_1606502_1.pdf",
       "nota": "Pago mensual. Tras la integración con Fibra Macquarie, las cifras no son del todo comparables con las de antes de la fusión.",
       "titulos": 4804828304,
       "nav": 13.57,
