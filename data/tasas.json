@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-11-23",
- "nota": "Tasas anuales brutas, antes de impuestos, tomadas de los sitios oficiales al 23-nov-2026. Cambian sin aviso; confirma en la app o el sitio oficial antes de invertir.",
+ "actualizado": "2026-11-30",
+ "nota": "Tasas anuales brutas, antes de impuestos, tomadas de los sitios oficiales al 30-nov-2026. Cambian sin aviso; confirma en la app o el sitio oficial antes de invertir.",
  "cuentas": [
   {
    "inst": "Openbank",
    "tipo": "Banco",
    "tasa": 13.0,
-   "cond": "13% fijo en Apartado Open hasta $30,000 (promocional: requiere al menos una compra o pago con su tarjeta). GAT nominal 13.88%, real 9.31%. De $30,000.01 a $1M: 7% (GAT nom. 7.25%, real 2.95%). Más de $1M: 6.5% (GAT nom. 6.72%, real 2.43%). Cálculo 07-sep-2026, vigente al 07-feb-2027",
+   "cond": "13% fijo en Apartado Open hasta $30,000 (promocional: requiere al menos una compra o pago con su tarjeta). GAT nominal 13.88%, real 9.31%. De $30,000.01 a $1M: 7% (GAT nom. 7.25%, real 2.95%). Más de $1M: 6.5% (GAT nom. 6.72%, real 2.43%). Cálculo 07-sep-2026, vigente al 07-feb-2027. Nota: sitio oficial no accesible el 30-nov-2026; tasa no re-verificada",
    "prot": "IPAB 400,000 UDIs",
    "fuente": "https://www.openbank.mx/",
    "verificado": true,
@@ -125,8 +125,8 @@
   {
    "inst": "CETES 28 días (Cetesdirecto)",
    "tipo": "Gobierno",
-   "tasa": 6.19,
-   "cond": "CETES a 28 días (1 mes): 6.19% anual. Tabla oficial de Cetesdirecto «CETES 23 noviembre 2026». Subasta de Banxico del 17-nov-2026: 6.19%. Otros plazos en la misma tabla: 3 meses 6.49%, 6 meses 6.67%, 1 año 6.95%, 2 años 7.87%. También se actualiza sola la gráfica Inflación vs CETES",
+   "tasa": 6.2,
+   "cond": "CETES a 28 días (1 mes): 6.20% anual. Tabla oficial de Cetesdirecto «CETES 30 noviembre 2026». Otros plazos en la misma tabla: 3 meses 6.49%, 6 meses 6.66%, 1 año 6.88%, 2 años 7.87%. También se actualiza sola la gráfica Inflación vs CETES",
    "prot": "Gobierno Federal",
    "fuente": "https://www.cetesdirecto.com/tablas/valores_gubernamentales/cetes.html",
    "verificado": true,
