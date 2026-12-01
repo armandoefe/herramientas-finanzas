@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-11-27",
- "actualizado_hora": "2026-11-27T21:27:03-0600",
+ "actualizado": "2026-12-01",
+ "actualizado_hora": "2026-12-01T04:05:52-0600",
  "fuente": "Yahoo Finance (yfinance). Precios no oficiales y pueden ir con retraso.",
  "precios": {
   "FMTY14": {
    "ticker": "FMTY14.MX",
-   "precio": 16.81,
-   "fecha": "2026-11-27",
-   "cambio_pct": 0.0,
+   "precio": 16.4,
+   "fecha": "2026-11-30",
+   "cambio_pct": -2.84,
    "min_52s": 13.35,
    "max_52s": 17.15,
-   "volumen": 2301386,
-   "yield_12m": 6.15,
-   "capitalizacion": 80769163790.24,
+   "volumen": 7944244,
+   "yield_12m": 5.79,
+   "capitalizacion": 78799184185.6,
    "historico": [
     [
      "2021-12-05",
@@ -1056,7 +1056,11 @@
     ],
     [
      "2026-11-29",
-     16.81
+     16.88
+    ],
+    [
+     "2026-12-06",
+     16.4
     ]
    ],
    "error": null,
@@ -1064,14 +1068,14 @@
   },
   "DANHOS13": {
    "ticker": "DANHOS13.MX",
-   "precio": 29.75,
-   "fecha": "2026-11-27",
-   "cambio_pct": 0.95,
+   "precio": 29.14,
+   "fecha": "2026-11-30",
+   "cambio_pct": -1.65,
    "min_52s": 24.83,
    "max_52s": 32.14,
-   "volumen": 210518,
-   "yield_12m": 6.05,
-   "capitalizacion": 48302308964.0,
+   "volumen": 856384,
+   "yield_12m": 6.18,
+   "capitalizacion": 47311908679.36,
    "historico": [
     [
      "2021-12-05",
@@ -2115,7 +2119,11 @@
     ],
     [
      "2026-11-29",
-     29.75
+     29.63
+    ],
+    [
+     "2026-12-06",
+     29.14
     ]
    ],
    "error": null,
@@ -2123,14 +2131,14 @@
   },
   "FUNO11": {
    "ticker": "FUNO11.MX",
-   "precio": 36.1,
-   "fecha": "2026-11-27",
-   "cambio_pct": -0.52,
+   "precio": 36.98,
+   "fecha": "2026-11-30",
+   "cambio_pct": 2.21,
    "min_52s": 26.0,
    "max_52s": 37.66,
-   "volumen": 4206251,
-   "yield_12m": 7.23,
-   "capitalizacion": 138581538602.4,
+   "volumen": 20527651,
+   "yield_12m": 7.06,
+   "capitalizacion": 141959703532.32,
    "historico": [
     [
      "2021-12-05",
@@ -3174,7 +3182,11 @@
     ],
     [
      "2026-11-29",
-     36.1
+     36.18
+    ],
+    [
+     "2026-12-06",
+     36.98
     ]
    ],
    "error": null,
@@ -3182,14 +3194,14 @@
   },
   "FNOVA17": {
    "ticker": "FNOVA17.MX",
-   "precio": 43.27,
-   "fecha": "2026-11-27",
-   "cambio_pct": 53.71,
+   "precio": 28.15,
+   "fecha": "2026-11-30",
+   "cambio_pct": 0.0,
    "min_52s": 28.15,
-   "max_52s": 43.39,
-   "volumen": 40865,
-   "yield_12m": 5.75,
-   "capitalizacion": 25699386927.56,
+   "max_52s": 28.15,
+   "volumen": 0,
+   "yield_12m": 8.84,
+   "capitalizacion": 16719152808.2,
    "historico": [
     [
      "2021-12-05",
@@ -4233,22 +4245,27 @@
     ],
     [
      "2026-11-29",
-     43.27
+     28.15
+    ],
+    [
+     "2026-12-06",
+     28.15
     ]
    ],
    "error": null,
-   "obsoleto": false
+   "obsoleto": false,
+   "aviso": "Yahoo Finance no reporta operaciones recientes (volumen 0); el precio puede estar desactualizado."
   },
   "FIBRAPL14": {
    "ticker": "FIBRAPL14.MX",
-   "precio": 86.18,
-   "fecha": "2026-11-27",
-   "cambio_pct": 0.19,
+   "precio": 83.94,
+   "fecha": "2026-11-30",
+   "cambio_pct": -2.82,
    "min_52s": 71.46,
    "max_52s": 89.13,
-   "volumen": 194408,
-   "yield_12m": 4.18,
-   "capitalizacion": 143765847435.8,
+   "volumen": 3782032,
+   "yield_12m": 4.29,
+   "capitalizacion": 140029069781.4,
    "historico": [
     [
      "2021-12-05",
@@ -5292,7 +5309,11 @@
     ],
     [
      "2026-11-29",
-     86.18
+     86.38
+    ],
+    [
+     "2026-12-06",
+     83.94
     ]
    ],
    "error": null,
@@ -5300,14 +5321,14 @@
   },
   "FCFE18": {
    "ticker": "FCFE18.MX",
-   "precio": 24.37,
-   "fecha": "2026-11-27",
-   "cambio_pct": -0.53,
+   "precio": 24.38,
+   "fecha": "2026-11-30",
+   "cambio_pct": 0.04,
    "min_52s": 21.66,
    "max_52s": 25.5,
-   "volumen": 472287,
-   "yield_12m": 12.74,
-   "capitalizacion": 20792372166.07,
+   "volumen": 1258261,
+   "yield_12m": 12.73,
+   "capitalizacion": 20800904120.18,
    "historico": [
     [
      "2021-12-05",
@@ -6352,6 +6373,10 @@
     [
      "2026-11-29",
      24.37
+    ],
+    [
+     "2026-12-06",
+     24.38
     ]
    ],
    "error": null,
@@ -6359,14 +6384,14 @@
   },
   "FHIPO14": {
    "ticker": "FHIPO14.MX",
-   "precio": 13.96,
-   "fecha": "2026-11-27",
-   "cambio_pct": 0.43,
+   "precio": 13.97,
+   "fecha": "2026-11-30",
+   "cambio_pct": -0.14,
    "min_52s": 13.48,
    "max_52s": 15.24,
-   "volumen": 7274,
-   "yield_12m": 10.21,
-   "capitalizacion": 5211969615.64,
+   "volumen": 3578,
+   "yield_12m": 10.2,
+   "capitalizacion": 5215703118.23,
    "historico": [
     [
      "2021-12-05",
@@ -7410,7 +7435,11 @@
     ],
     [
      "2026-11-29",
-     13.96
+     13.99
+    ],
+    [
+     "2026-12-06",
+     13.97
     ]
    ],
    "error": null,
@@ -7418,14 +7447,14 @@
   },
   "FSHOP13": {
    "ticker": "FSHOP13.MX",
-   "precio": 12.32,
-   "fecha": "2026-11-27",
-   "cambio_pct": 1.07,
+   "precio": 12.3,
+   "fecha": "2026-11-30",
+   "cambio_pct": -0.16,
    "min_52s": 8.51,
    "max_52s": 13.1,
-   "volumen": 318092,
-   "yield_12m": 6.43,
-   "capitalizacion": 7849262270.08,
+   "volumen": 56097,
+   "yield_12m": 6.44,
+   "capitalizacion": 7836519961.2,
    "historico": [
     [
      "2021-12-05",
@@ -8470,6 +8499,10 @@
     [
      "2026-11-29",
      12.32
+    ],
+    [
+     "2026-12-06",
+     12.3
     ]
    ],
    "error": null,
@@ -8477,14 +8510,14 @@
   },
   "FIHO12": {
    "ticker": "FIHO12.MX",
-   "precio": 7.46,
-   "fecha": "2026-11-27",
-   "cambio_pct": 0.13,
+   "precio": 7.4,
+   "fecha": "2026-11-30",
+   "cambio_pct": -0.8,
    "min_52s": 6.9,
    "max_52s": 8.38,
-   "volumen": 50866,
-   "yield_12m": 8.26,
-   "capitalizacion": 5891203343.32,
+   "volumen": 91937,
+   "yield_12m": 8.33,
+   "capitalizacion": 5843821010.8,
    "historico": [
     [
      "2021-12-05",
@@ -9529,6 +9562,10 @@
     [
      "2026-11-29",
      7.46
+    ],
+    [
+     "2026-12-06",
+     7.4
     ]
    ],
    "error": null,
@@ -9536,14 +9573,14 @@
   },
   "NEXT25": {
    "ticker": "NEXT25.MX",
-   "precio": 98.57,
-   "fecha": "2026-11-27",
-   "cambio_pct": -0.19,
+   "precio": 98.52,
+   "fecha": "2026-11-30",
+   "cambio_pct": -0.05,
    "min_52s": 89.55,
    "max_52s": 100.49,
-   "volumen": 58488,
-   "yield_12m": 6.01,
-   "capitalizacion": 40009916077.74,
+   "volumen": 39532,
+   "yield_12m": 6.02,
+   "capitalizacion": 39989620898.64,
    "historico": [
     [
      "2025-08-03",
@@ -9824,6 +9861,10 @@
     [
      "2026-11-29",
      98.57
+    ],
+    [
+     "2026-12-06",
+     98.52
     ]
    ],
    "error": null,
@@ -9831,13 +9872,13 @@
   },
   "FMX23": {
    "ticker": "FMX23.MX",
-   "precio": 33.72,
-   "fecha": "2026-11-27",
-   "cambio_pct": -0.59,
+   "precio": 33.57,
+   "fecha": "2026-11-30",
+   "cambio_pct": -0.44,
    "min_52s": 27.14,
    "max_52s": 45.9,
-   "volumen": 160401,
-   "yield_12m": 4.11,
+   "volumen": 132931,
+   "yield_12m": 4.13,
    "capitalizacion": null,
    "historico": [
     [
@@ -10447,6 +10488,10 @@
     [
      "2026-11-29",
      33.72
+    ],
+    [
+     "2026-12-06",
+     33.57
     ]
    ],
    "error": null,
@@ -10455,11 +10500,11 @@
   "FINN13": {
    "ticker": "FINN13.MX",
    "precio": 4.77,
-   "fecha": "2026-11-27",
-   "cambio_pct": 0.21,
+   "fecha": "2026-11-30",
+   "cambio_pct": 0.0,
    "min_52s": 4.35,
    "max_52s": 5.78,
-   "volumen": 3003,
+   "volumen": 3801,
    "yield_12m": 7.34,
    "capitalizacion": 3459727664.91,
    "historico": [
@@ -11506,6 +11551,10 @@
     [
      "2026-11-29",
      4.77
+    ],
+    [
+     "2026-12-06",
+     4.77
     ]
    ],
    "error": null,
@@ -11514,11 +11563,11 @@
   "STORAGE18": {
    "ticker": "STORAGE18.MX",
    "precio": 24.39,
-   "fecha": "2026-11-27",
-   "cambio_pct": 1.2,
+   "fecha": "2026-11-30",
+   "cambio_pct": 0.0,
    "min_52s": 23.79,
    "max_52s": 27.0,
-   "volumen": 26276,
+   "volumen": 17602,
    "yield_12m": 3.71,
    "capitalizacion": 6345773175.78,
    "historico": [
@@ -12421,6 +12470,10 @@
     [
      "2026-11-29",
      24.39
+    ],
+    [
+     "2026-12-06",
+     24.39
     ]
    ],
    "error": null,
@@ -12433,14 +12486,14 @@
   },
   "FIBRAMQ12": {
    "ticker": "FIBRAMQ12.MX",
-   "precio": 44.02,
-   "fecha": "2026-11-27",
-   "cambio_pct": 0.05,
-   "min_52s": 30.68,
+   "precio": 43.85,
+   "fecha": "2026-11-30",
+   "cambio_pct": -0.36,
+   "min_52s": 30.81,
    "max_52s": 47.0,
-   "volumen": 27663,
-   "yield_12m": 7.42,
-   "capitalizacion": 35097647695.94,
+   "volumen": 43147,
+   "yield_12m": 7.45,
+   "capitalizacion": 34962104758.45,
    "historico": [
     [
      "2021-12-05",
@@ -13484,7 +13537,11 @@
     ],
     [
      "2026-11-29",
-     44.02
+     44.01
+    ],
+    [
+     "2026-12-06",
+     43.85
     ]
    ],
    "error": null,
