@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-11-30",
- "nota": "Tasas anuales brutas, antes de impuestos, tomadas de los sitios oficiales al 30-nov-2026. Cambian sin aviso; confirma en la app o el sitio oficial antes de invertir.",
+ "actualizado": "2026-12-07",
+ "nota": "Tasas anuales brutas, antes de impuestos, tomadas de los sitios oficiales al 7-dic-2026. Cambian sin aviso; confirma en la app o el sitio oficial antes de invertir.",
  "cuentas": [
   {
    "inst": "Openbank",
@@ -16,7 +16,7 @@
    "inst": "Nu",
    "tipo": "Banco",
    "tasa": 13.0,
-   "cond": "Cajita Turbo: 13% anual fijo (GAT nom. 13.88%, real 9.56%). Requiere al menos una compra con tarjeta Nu de débito o crédito cada 30 días; solo una Cajita Turbo. Cajita 24/7: 6.50% promocional (tasa de contrato 6%; GAT nom. 6.72%, real 2.67%). Ahorro congelado: 6.55% (7 días), 6.60% (28), 6.70% (90) y 6.80% (180 días). Cálculo 18-nov-2026; vigencia al 30-nov-2026",
+   "cond": "Cajita Turbo: 13% anual fijo (GAT nom. 13.88%, real 9.56%). Requiere al menos una compra con tarjeta Nu de débito o crédito cada 30 días; solo una Cajita Turbo. Cajitas Nu (24/7): 6.25% (GAT nom. 6.45%, real 2.41%). Ahorro congelado: 6.30% (7 días), 6.35% (28), 6.45% (90) y 6.55% (180 días). Cálculo 5-nov-2026; vigencia al 30-dic-2026",
    "prot": "IPAB 400,000 UDIs",
    "fuente": "https://nu.com.mx/cuenta/rendimientos/",
    "verificado": true,
@@ -26,7 +26,7 @@
    "inst": "Stori",
    "tipo": "SOFIPO",
    "tasa": 15.0,
-   "cond": "Hasta 15.01% GAT nominal en Stori Inversión+ a 60 días con Stori Pro (tope $10,000; aplican restricciones y términos del programa; el sitio dice 'por tiempo limitado' y no muestra fecha de vigencia, la anterior era al 16-nov-2026). Apartados: 7.25% GAT nominal, liquidez 24/7. Otros plazos Inversión+ (sitio oficial al 23-nov-2026): 30 días 7.05% GAT; 90 días 11.00% GAT; 180 días 12.00% GAT; 360 días 8.25% GAT",
+   "cond": "Hasta 15.01% GAT nominal en Stori Inversión+ a 60 días con Stori Pro (tope $10,000; aplican restricciones y términos del programa; el sitio dice 'por tiempo limitado' y no muestra fecha de vigencia). Apartados: 7.25% GAT nominal, liquidez 24/7. Otros plazos Inversión+ (sitio oficial al 7-dic-2026): 30 días 7.05% GAT; 90 días 11.00% GAT; 180 días 10.00% GAT; 360 días 8.25% GAT",
    "prot": "PROSOFIPO 25,000 UDIs",
    "fuente": "https://www.storicard.com/stori-cuentamas",
    "verificado": true,
@@ -85,8 +85,8 @@
   {
    "inst": "Plata",
    "tipo": "Banco",
-   "tasa": 15.0,
-   "cond": "Hasta 15% anual en los primeros $25,000 por 60 días (GAT nom. 16.08%, real 11.66%; cálculo 30-jul-2026). Después, Ahorro Flexible: 8.5% sin tope con Plata+ (GAT nom. 8.84%, real 4.52%; desde 07-oct-2026) o 7% sin Plata+ (GAT nom. 7.23%, real 3.36%). Plata Cuenta: 7% sobre los primeros $20,000 con Plata+. Ahorro Fijo con Plata+: 9%–10.5% a 30–360 días (360 días GAT nom. 10.5%, real 6.12%)",
+   "tasa": 27.0,
+   "cond": "Promoción Ahorro Ultra: 27% en los primeros $27,000 por 30 días (GAT nom. 30.60%, real 25.65%; solo clientes que abren Ahorro Ultra por primera vez, vigente del 1 al 27-dic-2026). Después, Ahorro Flexible: 8.5% sin tope con Plata+ (GAT nom. 8.84%, real 4.52%; desde 07-oct-2026) o 7% sin Plata+ (GAT nom. 7.23%, real 3.36%). Plata Cuenta: 7% sobre los primeros $20,000 con Plata+. Ahorro Fijo con Plata+: 9%–10.5% a 30–360 días (360 días GAT nom. 10.5%, real 6.12%)",
    "prot": "IPAB 400,000 UDIs",
    "fuente": "https://bancoplata.mx/es/cuenta",
    "verificado": true,
@@ -106,7 +106,7 @@
    "inst": "Revolut",
    "tipo": "Banco",
    "tasa": 15.0,
-   "cond": "Hasta 15% anual fijo en los primeros $25,000, pagado diario (GAT nom. 16.18%, real 11.98%; cálculo 30-abr-2026, vigente hasta que Revolut avise). La tasa mejorada dura 30 días al activarla; para mantenerla: al menos 4 compras de $50 o más cada 30 días (y agregar la tarjeta a Apple/Google Pay), o un plan Plus, Premium, Metal o Ultra. De $25,000.01 a $1M: 7.00% Estándar/Plus, 7.30% Premium, 7.50% Metal, 7.80% Ultra. Más de $1M: hasta 5.30%",
+   "cond": "Hasta 15% anual fijo en los primeros $25,000 con un plan de pago (Plus, Premium, Metal o Ultra), pagado diario. Plan Estándar (gratis): 13% por 30 días (GAT nom. 13.88%, real 9.42%; cálculo 31-oct-2026); para mantenerlo, 4 compras de $50 o más cada 30 días (y agregar la tarjeta a Apple/Google Pay). De $25,000.01 a $1M: 7.00% Estándar/Plus, 7.30% Premium, 7.50% Metal, 7.80% Ultra. Más de $1M: hasta 5.30%",
    "prot": "IPAB 400,000 UDIs",
    "fuente": "https://www.revolut.com/es-MX/instant-access-savings/",
    "verificado": true,
