@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-07",
- "nota": "Tasas anuales brutas, antes de impuestos, tomadas de los sitios oficiales al 7-dic-2026. Cambian sin aviso; confirma en la app o el sitio oficial antes de invertir.",
+ "actualizado": "2026-12-14",
+ "nota": "Tasas anuales brutas, antes de impuestos, tomadas de los sitios oficiales al 14-dic-2026. Cambian sin aviso; confirma en la app o el sitio oficial antes de invertir.",
  "cuentas": [
   {
    "inst": "Openbank",
@@ -126,7 +126,7 @@
    "inst": "CETES 28 días (Cetesdirecto)",
    "tipo": "Gobierno",
    "tasa": 6.2,
-   "cond": "CETES a 28 días (1 mes): 6.20% anual. Tabla oficial de Cetesdirecto «CETES 30 noviembre 2026». Otros plazos en la misma tabla: 3 meses 6.49%, 6 meses 6.66%, 1 año 6.88%, 2 años 7.87%. También se actualiza sola la gráfica Inflación vs CETES",
+   "cond": "CETES a 28 días (1 mes): 6.20% anual. Tabla oficial de Cetesdirecto «CETES 14 diciembre 2026». Otros plazos en la misma tabla: 3 meses 6.45%, 6 meses 6.65%, 1 año 6.88%, 2 años 7.77%. También se actualiza sola la gráfica Inflación vs CETES",
    "prot": "Gobierno Federal",
    "fuente": "https://www.cetesdirecto.com/tablas/valores_gubernamentales/cetes.html",
    "verificado": true,
