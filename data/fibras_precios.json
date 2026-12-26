@@ -1,18 +1,18 @@
 {
- "actualizado": "2026-12-24",
- "actualizado_hora": "2026-12-24T19:32:02-0600",
+ "actualizado": "2026-12-25",
+ "actualizado_hora": "2026-12-25T19:28:48-0600",
  "fuente": "Yahoo Finance (yfinance). Precios no oficiales y pueden ir con retraso.",
  "precios": {
   "FMTY14": {
    "ticker": "FMTY14.MX",
-   "precio": 17.12,
+   "precio": 17.09,
    "fecha": "2026-12-24",
-   "cambio_pct": 0.18,
+   "cambio_pct": -0.0,
    "min_52s": 13.35,
    "max_52s": 17.17,
-   "volumen": 538659,
-   "yield_12m": 5.94,
-   "capitalizacion": 82258660564.48,
+   "volumen": 538582,
+   "yield_12m": 5.95,
+   "capitalizacion": 82114515715.36,
    "historico": [
     [
      "2021-12-26",
@@ -1060,7 +1060,7 @@
     ],
     [
      "2026-12-27",
-     17.12
+     17.09
     ]
    ],
    "error": null,
@@ -1068,14 +1068,14 @@
   },
   "DANHOS13": {
    "ticker": "DANHOS13.MX",
-   "precio": 29.62,
+   "precio": 29.65,
    "fecha": "2026-12-24",
-   "cambio_pct": -0.03,
+   "cambio_pct": 0.07,
    "min_52s": 24.83,
    "max_52s": 32.14,
-   "volumen": 97324,
-   "yield_12m": 6.08,
-   "capitalizacion": 48091240050.88,
+   "volumen": 96814,
+   "yield_12m": 6.07,
+   "capitalizacion": 48139948261.6,
    "historico": [
     [
      "2021-12-26",
@@ -2123,7 +2123,7 @@
     ],
     [
      "2026-12-27",
-     29.62
+     29.65
     ]
    ],
    "error": null,
@@ -2131,14 +2131,14 @@
   },
   "FUNO11": {
    "ticker": "FUNO11.MX",
-   "precio": 36.37,
+   "precio": 36.34,
    "fecha": "2026-12-24",
-   "cambio_pct": -1.14,
+   "cambio_pct": -1.22,
    "min_52s": 26.2,
    "max_52s": 37.66,
-   "volumen": 1070598,
+   "volumen": 1070104,
    "yield_12m": 7.18,
-   "capitalizacion": 139618021024.08,
+   "capitalizacion": 139502856310.56,
    "historico": [
     [
      "2021-12-26",
@@ -3186,7 +3186,7 @@
     ],
     [
      "2026-12-27",
-     36.37
+     36.34
     ]
    ],
    "error": null,
@@ -3194,14 +3194,14 @@
   },
   "FNOVA17": {
    "ticker": "FNOVA17.MX",
-   "precio": 44.5,
+   "precio": 28.15,
    "fecha": "2026-12-24",
-   "cambio_pct": 58.08,
+   "cambio_pct": 0.0,
    "min_52s": 28.15,
-   "max_52s": 44.5,
-   "volumen": 2977,
-   "yield_12m": 5.59,
-   "capitalizacion": 26429921846.0,
+   "max_52s": 28.15,
+   "volumen": 0,
+   "yield_12m": 8.84,
+   "capitalizacion": 16719152808.2,
    "historico": [
     [
      "2021-12-26",
@@ -4249,22 +4249,23 @@
     ],
     [
      "2026-12-27",
-     44.5
+     28.15
     ]
    ],
    "error": null,
-   "obsoleto": false
+   "obsoleto": false,
+   "aviso": "Yahoo Finance no reporta operaciones recientes (volumen 0); el precio puede estar desactualizado."
   },
   "FIBRAPL14": {
    "ticker": "FIBRAPL14.MX",
-   "precio": 89.73,
+   "precio": 89.53,
    "fecha": "2026-12-24",
-   "cambio_pct": 0.53,
+   "cambio_pct": 0.3,
    "min_52s": 71.61,
    "max_52s": 89.9,
-   "volumen": 97577,
-   "yield_12m": 3.24,
-   "capitalizacion": 149687972736.3,
+   "volumen": 97500,
+   "yield_12m": 3.25,
+   "capitalizacion": 149354331874.3,
    "historico": [
     [
      "2021-12-26",
@@ -5312,7 +5313,7 @@
     ],
     [
      "2026-12-27",
-     89.73
+     89.53
     ]
    ],
    "error": null,
@@ -6388,7 +6389,7 @@
    "cambio_pct": 0.28,
    "min_52s": 13.5,
    "max_52s": 15.24,
-   "volumen": 615,
+   "volumen": 320,
    "yield_12m": 9.9,
    "capitalizacion": 5372510227.01,
    "historico": [
@@ -7451,7 +7452,7 @@
    "cambio_pct": -0.92,
    "min_52s": 8.61,
    "max_52s": 14.52,
-   "volumen": 17202,
+   "volumen": 16920,
    "yield_12m": 5.67,
    "capitalizacion": 8913245061.56,
    "historico": [
@@ -8514,7 +8515,7 @@
    "cambio_pct": 0.51,
    "min_52s": 6.9,
    "max_52s": 8.3,
-   "volumen": 6478,
+   "volumen": 6306,
    "yield_12m": 7.8,
    "capitalizacion": 6238673781.8,
    "historico": [
@@ -10527,7 +10528,7 @@
    "cambio_pct": -0.21,
    "min_52s": 4.35,
    "max_52s": 5.78,
-   "volumen": 6195,
+   "volumen": 6006,
    "yield_12m": 7.4,
    "capitalizacion": 3430715273.59,
    "historico": [
@@ -12518,7 +12519,7 @@
    "cambio_pct": 0.0,
    "min_52s": 32.3,
    "max_52s": 47.0,
-   "volumen": 56867,
+   "volumen": 56743,
    "yield_12m": 7.42,
    "capitalizacion": 35081701468.0,
    "historico": [
